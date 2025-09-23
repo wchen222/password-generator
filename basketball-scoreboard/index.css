@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+}
+
+@font-face {
+    font-family: "clock1";
+    src: url(clock1.ttf);
+}
+
+@font-face {
+    font-family: "clock2";
+    src: url(clock2.ttf);
+}
+
+
+/*
+text-blue: #9AABD8ff
+text-pink: #F94F6Dff
+background: #1B244Aff
+white: #EEEEEEff
+
+*/
+.container {
+    display: flex;
+    justify-content: space-around;
+    color: #EEEEEEff;
+    border-radius: 4px;;
+}
+
+.board {
+    background-color: #1B244AFF;
+    border-radius: 4px;;
+    width: 250px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.screen {
+    background-color: black;
+    height: 50px;
+    width: 75px;
+}
+
+.score {
+    font-family: clock1;
+    color: #F94F6Dff;
+    text-shadow: 0px 0px 12px #F94F6Dff;
+
+}
+
+.side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 65px;
+    border-radius: 10px;
+}
+
+button {
+    font-family: clock2;
+    border-radius: 4px;
+    border: 1px solid #9AABD8ff;
+    background-color: transparent;
+    color: #9AABD8ff;
+    font-size: smaller;
+    margin-top: 12px;
+}
+
+.title {
+    font-weight: bold;
+    font-size: larger;
+}
+
+
+#resetBtn {
+    display: flex;
+    margin: 12px auto;
+    color: #F94F6Dff;
+    border-color: #F94F6Dff;
+}
